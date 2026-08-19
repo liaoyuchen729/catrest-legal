@@ -37,18 +37,17 @@
 
 <h2>Reminders</h2>
 
-<h3>Why does CatRest ask for Screen Time permission?</h3>
-<p>So that reminders arrive at a sensible moment. CatRest reads how long you have been continuously using the apps <em>you</em> choose, and only speaks up once that reaches the interval you set (15, 30, 45 or 60 minutes). Without this permission it cannot tell whether you are actually looking at the screen, so it would have to nag you on a fixed timer instead.</p>
-<p>Apple's Screen Time framework processes this entirely on your device. The developer cannot read which apps you use, and none of it is ever uploaded.</p>
+<h3>How does the reminder decide when to speak up?</h3>
+<p>It counts from your last completed eye-care session. Pick an interval in the settings page &mdash; 30 minutes, 45 minutes, 1 hour, 2 hours or 3 hours &mdash; and once that much time has passed, your cat says something. Finishing a session starts the count over.</p>
+<p>That is the whole mechanism. CatRest does not measure how long you use your phone and does not ask for Screen Time permission &mdash; it only needs permission to send notifications.</p>
 
 <h3>I'm not getting any reminders.</h3>
 <p>Check these in order:</p>
 <ul>
   <li>Settings &rarr; Notifications &rarr; CatRest &mdash; make sure notifications are allowed.</li>
   <li>In CatRest, open the settings page and confirm the reminder interval is not set to "off".</li>
-  <li>Make sure you have selected at least one app or category to watch. If nothing is selected, there is nothing to measure.</li>
-  <li>Settings &rarr; Screen Time &mdash; confirm CatRest still has authorization. Revoking it stops reminders.</li>
-  <li>Remember the reminder only fires after <em>continuous</em> use reaches your interval. Putting the phone down resets it, by design.</li>
+  <li>In the same page, check that the eye-care reminder toggle under Notification types is on.</li>
+  <li>Remember the count restarts every time you finish a session &mdash; if you have just done one, the next reminder is a full interval away.</li>
 </ul>
 
 <h3>Can I turn reminders off completely?</h3>
