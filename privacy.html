@@ -36,18 +36,10 @@
 <h3>2.1 Progress data (on device / your iCloud only)</h3>
 <p>Eye-exercise records, check-ins, fish-jerky balance, collected cats and items, and in-app settings (language, volume, reminder interval, etc.) are stored locally on your device. If your device is signed in to iCloud with iCloud Drive enabled, a small amount of this progress data is synced via Apple's <strong>iCloud Key-Value Storage</strong> so your progress can be restored on a new device or after reinstalling. This sync is provided and encrypted by Apple; the data lives in your personal iCloud account and is not accessible to the developer.</p>
 
-<h3>2.2 Screen Time (processed entirely on device; never leaves it)</h3>
-<p>If you choose to enable eye-rest reminders, the App requests Apple's <strong>Screen Time (Family Controls)</strong> authorization in order to remind you after your device usage reaches the duration you set. By design of Apple's framework:</p>
-<ul>
-  <li>screen-time data is processed by iOS <strong>entirely on your device</strong>;</li>
-  <li>the developer <strong>cannot read, collect, or transmit</strong> your screen-time data or information about which apps you use;</li>
-  <li>you can disable this feature in the App at any time, or revoke the authorization in Settings → Screen Time.</li>
-</ul>
-
-<h3>2.3 Notifications</h3>
+<h3>2.2 Notifications</h3>
 <p>The App uses <strong>local notifications</strong> only (eye-rest reminders, check-in reminders, travel updates). Notification content is generated on your device and never passes through any server. You can turn notifications off in the App or in system Settings at any time.</p>
 
-<h3>2.4 In-App Purchases</h3>
+<h3>2.3 In-App Purchases</h3>
 <p>All purchases (such as "A Big Bucket of Fish Jerky", "Full House of Cats", and "Cat Mystery Box") are handled by Apple's App Store. Payment is processed by Apple; the developer <strong>never receives</strong> your card number, billing address, or any other payment details. Purchase state (e.g. an "unlocked" flag) is stored only on your device and in your iCloud as an anonymous flag.</p>
 
 <h2>3. What We Do NOT Do</h2>
